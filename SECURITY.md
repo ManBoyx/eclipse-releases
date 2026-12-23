@@ -16,4 +16,4 @@ Seule la dernière version stable reçoit des correctifs de sécurité.
   sur GitHub. Elle se désactive dans les réglages.
 - **Mises à jour :** refusées si l'empreinte SHA-256 ou la signature (liée au numéro de version) ne correspond pas.
 - **Commandes lancées par l'IA :** confirmation demandée, élévation de privilèges (sudo, runas) toujours refusée,
-  aucune isolation (elles s’exécutent avec vos droits).
+  aucune isolation (elles s'exécutent avec vos droits : voir docs/LIMITES.md).
